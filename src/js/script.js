@@ -8,7 +8,7 @@ async function configurarCamera(){
     try{
         //solicita a perssao para acessar a camera do usuario
         const midia= await navigator.mediaDevices.getUserMedia({
-            video:{ facingMode:"enviroment"},
+            video:{ facingMode:"environment"},
             audio: false
         });
         videoElemento.srcObject = midia;
